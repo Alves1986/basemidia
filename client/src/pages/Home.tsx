@@ -293,7 +293,7 @@ export default function Home() {
         </div>
         <div className="hero-visual">
           <div className="visual-label label-top">
-            PAINEL DE CONTROLE <span>LIVE</span>
+            PAINEL DE CONTROLE <span>ILUSTRATIVO</span>
           </div>
           <div className="dashboard-frame">
             <img
@@ -509,7 +509,7 @@ export default function Home() {
               fontWeight: "bold",
             }}
           >
-            LEITURA ATIVA
+            LEITURA ILUSTRATIVA
           </div>
           <div
             style={{
@@ -522,7 +522,7 @@ export default function Home() {
               fontFamily: "monospace",
             }}
           >
-            ATUALIZAÇÃO / 24H
+            EXEMPLO ILUSTRATIVO
           </div>
         </div>
         <div className="proof-copy">
@@ -636,7 +636,7 @@ export default function Home() {
           <a className="footer-admin-link" href="/auth">
             Área restrita <ArrowUpRight size={12} />
           </a>
-          <span>© 2026 BASE MÍDIA</span>
+          <span>© {new Date().getFullYear()} BASE MÍDIA</span>
           <span>Privacidade & dados</span>
         </div>
       </footer>
